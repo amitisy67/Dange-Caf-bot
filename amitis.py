@@ -93,7 +93,7 @@ async def feedback_receive(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text('Thanks for your review! 🤎')
     
 
-app = ApplicationBuilder().token('9073083123:AAF9wtH4yUhkrY4oM2XyShfZAn4Hb_Z7aS0').build() 
+app = ApplicationBuilder().token('token').build() 
 hi=CommandHandler('start',start)
 app.add_handler(hi)
 app.add_handler(MessageHandler(filters.Regex('^📞 Contact us$'), contact))
